@@ -1,0 +1,1 @@
+this is teh content that will show once user click on sidebar
